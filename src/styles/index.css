@@ -1,0 +1,8 @@
+.active {
+    background-color: rgb(98, 0, 255);
+    color: white;
+    transition: all 0.3s ease-in-out;
+    padding: 5px 10px;
+    border-radius: 10px;
+    text-align: center;
+}

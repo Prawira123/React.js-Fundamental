@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "title": "Erick Gans",
+        "content": "mantap bener",
+        "kategori": ["Belajar", "edukasi", "web developer", "pemula"],
+        "isNew":true
+    },
+    {
+        "id": 2,
+        "title": "Erick Kerens banget",
+        "content": "mantap bener",
+        "kategori": ["Belajar", "edukasi", "web developer", "pemula"],
+        "isNew":false
+    },
+    {
+        "id": 3,
+        "title": "Erick Kerens banget",
+        "content": "mantap bener",
+        "kategori": ["Belajar", "edukasi", "web developer", "pemula"],
+        "isNew":true
+    }
+]
